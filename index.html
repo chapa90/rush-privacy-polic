@@ -6,159 +6,210 @@
 <title>Política de Privacidad — RUSH Fitness</title>
 <style>
   :root { color-scheme: light; }
+  * { box-sizing: border-box; }
   body {
     margin: 0;
     padding: 0;
-    background: #f7f7f7;
+    background: #f4f4f4;
     color: #1a1a1a;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.6;
+    line-height: 1.65;
   }
+
+  .hero {
+    background: #0a0a0a;
+    padding: 56px 24px 44px;
+    text-align: center;
+  }
+  .hero img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.45);
+  }
+  .hero h1 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    margin: 24px 0 6px;
+  }
+  .hero p {
+    color: #9a9a9a;
+    font-size: 13px;
+    margin: 0;
+    letter-spacing: 0.4px;
+  }
+
   .wrap {
     max-width: 720px;
     margin: 0 auto;
-    padding: 48px 24px 80px;
+    padding: 0 24px 72px;
   }
-  header {
-    margin-bottom: 32px;
+  .card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+    margin-top: -28px;
+    padding: 40px 36px 8px;
+    position: relative;
   }
-  header h1 {
-    font-size: 28px;
-    margin: 0 0 8px;
-    letter-spacing: 0.5px;
-  }
-  header p {
-    margin: 0;
-    color: #555;
-    font-size: 14px;
-  }
+
   h2 {
-    font-size: 19px;
-    margin-top: 40px;
-    margin-bottom: 8px;
-    border-bottom: 1px solid #ddd;
-    padding-bottom: 6px;
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 36px;
+    margin-bottom: 10px;
+    color: #0a0a0a;
   }
-  p, li { font-size: 15px; color: #222; }
-  ul { padding-left: 20px; }
-  a { color: #0a0a0a; font-weight: 600; }
+  h2::before {
+    content: "";
+    display: block;
+    width: 32px;
+    height: 3px;
+    background: #0a0a0a;
+    border-radius: 2px;
+    margin-bottom: 10px;
+  }
+  p, li { font-size: 15px; color: #333; }
+  ul { padding-left: 20px; margin-top: 6px; }
+  li { margin-bottom: 4px; }
+  a { color: #0a0a0a; font-weight: 600; text-decoration: underline; }
+
+  .intro {
+    font-size: 15.5px;
+    color: #444;
+  }
+
   .contact {
-    margin-top: 48px;
-    padding: 20px;
-    background: #fff;
-    border: 1px solid #e3e3e3;
-    border-radius: 10px;
+    margin: 44px 0 32px;
+    padding: 22px 24px;
+    background: #0a0a0a;
+    border-radius: 14px;
+    color: #fff;
   }
+  .contact strong { display: block; margin-bottom: 6px; font-size: 15px; }
+  .contact a { color: #ffffff; }
+
   footer {
-    margin-top: 48px;
-    font-size: 12px;
-    color: #888;
     text-align: center;
+    padding: 28px 24px 40px;
+    font-size: 12px;
+    color: #999;
+  }
+
+  @media (max-width: 480px) {
+    .card { padding: 32px 22px 8px; }
+    .hero { padding: 44px 20px 36px; }
+    .hero img { width: 120px; height: 120px; }
   }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1>Política de Privacidad — RUSH Fitness</h1>
-    <p>Última actualización: 28 de diciembre de 2026</p>
-  </header>
 
-  <p>
-    Esta Política de Privacidad describe cómo RUSH Fitness ("nosotros", "la app")
-    recopila, usa y protege la información de las personas usuarias de la aplicación
-    móvil RUSH Fitness, utilizada para la reservación de clases y membresías en el
-    estudio.
-  </p>
-
-  <h2>1. Información que recopilamos</h2>
-  <p>Cuando creas una cuenta y usas la app, recopilamos:</p>
-  <ul>
-    <li>Nombre y apellidos</li>
-    <li>Correo electrónico</li>
-    <li>Número de teléfono (si lo proporcionas)</li>
-    <li>Foto de perfil (si decides subir una)</li>
-  </ul>
-
-  <h2>2. Información sobre el uso de la app</h2>
-  <p>También almacenamos la información necesaria para operar el servicio de reservaciones:</p>
-  <ul>
-    <li>Tus reservaciones de clases, su estado (confirmada, completada, cancelada) y tu historial de asistencia</li>
-    <li>Tu posición en listas de espera, si aplica</li>
-    <li>Las membresías y paquetes de clases que has adquirido o tienes activos</li>
-    <li>El historial de conversación con el asistente virtual (chatbot) dentro de la app, usado para responder tus preguntas sobre horarios y clases</li>
-  </ul>
-
-  <h2>3. Pagos</h2>
-  <p>
-    Los pagos dentro de la app son procesados por <strong>Stripe</strong>, un proveedor
-    de pagos externo especializado y certificado. RUSH Fitness <strong>no almacena
-    números de tarjeta ni datos completos de pago</strong> en sus propios servidores;
-    esa información es manejada directamente por Stripe conforme a sus propios
-    estándares de seguridad (PCI-DSS).
-  </p>
-
-  <h2>4. Con quién compartimos información</h2>
-  <p>No vendemos tu información personal. La compartimos únicamente con los proveedores de servicios necesarios para operar la app:</p>
-  <ul>
-    <li><strong>Supabase</strong> — nuestro proveedor de base de datos, autenticación y almacenamiento de archivos (como tu foto de perfil).</li>
-    <li><strong>Stripe</strong> — nuestro proveedor de procesamiento de pagos.</li>
-    <li><strong>Anthropic (Claude)</strong> — el proveedor de inteligencia artificial que impulsa el asistente virtual (chatbot) de la app, usado para responder preguntas sobre horarios y clases.</li>
-  </ul>
-
-  <h2>5. Cómo usamos tu información</h2>
-  <ul>
-    <li>Para crear y gestionar tu cuenta</li>
-    <li>Para procesar tus reservaciones, listas de espera, membresías y pagos</li>
-    <li>Para responder tus preguntas a través del asistente virtual</li>
-    <li>Para comunicarnos contigo sobre tus reservaciones o cambios en el servicio</li>
-  </ul>
-
-  <h2>6. Retención y eliminación de tus datos</h2>
-  <p>
-    Conservamos tu información mientras tu cuenta esté activa. Puedes eliminar tu
-    cuenta en cualquier momento directamente desde la app, en la sección
-    <strong>Perfil → "Eliminar mi cuenta"</strong>. Al hacerlo, tu cuenta y toda la
-    información asociada (reservaciones, listas de espera, paquetes, foto de perfil)
-    se eliminan de forma permanente.
-  </p>
-
-  <h2>7. Tus derechos</h2>
-  <p>Tienes derecho a:</p>
-  <ul>
-    <li>Acceder a la información personal que tenemos sobre ti</li>
-    <li>Corregir información incorrecta o desactualizada (por ejemplo, desde tu perfil en la app)</li>
-    <li>Solicitar la eliminación de tu cuenta y datos, ya sea desde la app o escribiéndonos directamente</li>
-  </ul>
-
-  <h2>8. Seguridad</h2>
-  <p>
-    Implementamos medidas técnicas razonables para proteger tu información, incluyendo
-    el control de acceso a nivel de base de datos (Row Level Security), de forma que
-    cada persona usuaria solo puede acceder a su propia información.
-  </p>
-
-  <h2>9. Menores de edad</h2>
-  <p>
-    RUSH Fitness no está dirigida a menores de edad sin la supervisión de un adulto
-    responsable de su membresía en el estudio.
-  </p>
-
-  <h2>10. Cambios a esta política</h2>
-  <p>
-    Podemos actualizar esta Política de Privacidad ocasionalmente. Si realizamos
-    cambios importantes, lo indicaremos actualizando la fecha al inicio de este
-    documento.
-  </p>
-
-  <div class="contact">
-    <strong>¿Preguntas sobre esta política o sobre tus datos?</strong><br>
-    Escríbenos a <a href="mailto:rushfitness.tampico@gmail.com">rushfitness.tampico@gmail.com</a>
+  <div class="hero">
+    <img src="logo.jpeg" alt="RUSH Fitness">
+    <h1>Política de Privacidad</h1>
+    <p>RUSH FITNESS · ÚLTIMA ACTUALIZACIÓN: 28 DE DICIEMBRE DE 2026</p>
   </div>
 
-  <footer>
-    RUSH Fitness
-  </footer>
-</div>
+  <div class="wrap">
+    <div class="card">
+      <p class="intro">
+        Esta Política de Privacidad describe cómo RUSH Fitness ("nosotros", "la app")
+        recopila, usa y protege la información de las personas usuarias de la aplicación
+        móvil RUSH Fitness, utilizada para la reservación de clases y membresías en el
+        estudio.
+      </p>
+
+      <h2>1. Información que recopilamos</h2>
+      <p>Cuando creas una cuenta y usas la app, recopilamos:</p>
+      <ul>
+        <li>Nombre y apellidos</li>
+        <li>Correo electrónico</li>
+        <li>Número de teléfono (si lo proporcionas)</li>
+        <li>Foto de perfil (si decides subir una)</li>
+      </ul>
+
+      <h2>2. Información sobre el uso de la app</h2>
+      <p>También almacenamos la información necesaria para operar el servicio de reservaciones:</p>
+      <ul>
+        <li>Tus reservaciones de clases, su estado (confirmada, completada, cancelada) y tu historial de asistencia</li>
+        <li>Tu posición en listas de espera, si aplica</li>
+        <li>Las membresías y paquetes de clases que has adquirido o tienes activos</li>
+        <li>El historial de conversación con el asistente virtual (chatbot) dentro de la app, usado para responder tus preguntas sobre horarios y clases</li>
+      </ul>
+
+      <h2>3. Pagos</h2>
+      <p>
+        Los pagos dentro de la app son procesados por <strong>Stripe</strong>, un proveedor
+        de pagos externo especializado y certificado. RUSH Fitness <strong>no almacena
+        números de tarjeta ni datos completos de pago</strong> en sus propios servidores;
+        esa información es manejada directamente por Stripe conforme a sus propios
+        estándares de seguridad (PCI-DSS).
+      </p>
+
+      <h2>4. Con quién compartimos información</h2>
+      <p>No vendemos tu información personal. La compartimos únicamente con los proveedores de servicios necesarios para operar la app:</p>
+      <ul>
+        <li><strong>Supabase</strong> — nuestro proveedor de base de datos, autenticación y almacenamiento de archivos (como tu foto de perfil).</li>
+        <li><strong>Stripe</strong> — nuestro proveedor de procesamiento de pagos.</li>
+        <li><strong>Anthropic (Claude)</strong> — el proveedor de inteligencia artificial que impulsa el asistente virtual (chatbot) de la app, usado para responder preguntas sobre horarios y clases.</li>
+      </ul>
+
+      <h2>5. Cómo usamos tu información</h2>
+      <ul>
+        <li>Para crear y gestionar tu cuenta</li>
+        <li>Para procesar tus reservaciones, listas de espera, membresías y pagos</li>
+        <li>Para responder tus preguntas a través del asistente virtual</li>
+        <li>Para comunicarnos contigo sobre tus reservaciones o cambios en el servicio</li>
+      </ul>
+
+      <h2>6. Retención y eliminación de tus datos</h2>
+      <p>
+        Conservamos tu información mientras tu cuenta esté activa. Puedes eliminar tu
+        cuenta en cualquier momento directamente desde la app, en la sección
+        <strong>Perfil → "Eliminar mi cuenta"</strong>. Al hacerlo, tu cuenta y toda la
+        información asociada (reservaciones, listas de espera, paquetes, foto de perfil)
+        se eliminan de forma permanente.
+      </p>
+
+      <h2>7. Tus derechos</h2>
+      <p>Tienes derecho a:</p>
+      <ul>
+        <li>Acceder a la información personal que tenemos sobre ti</li>
+        <li>Corregir información incorrecta o desactualizada (por ejemplo, desde tu perfil en la app)</li>
+        <li>Solicitar la eliminación de tu cuenta y datos, ya sea desde la app o escribiéndonos directamente</li>
+      </ul>
+
+      <h2>8. Seguridad</h2>
+      <p>
+        Implementamos medidas técnicas razonables para proteger tu información, incluyendo
+        el control de acceso a nivel de base de datos (Row Level Security), de forma que
+        cada persona usuaria solo puede acceder a su propia información.
+      </p>
+
+      <h2>9. Menores de edad</h2>
+      <p>
+        RUSH Fitness no está dirigida a menores de edad sin la supervisión de un adulto
+        responsable de su membresía en el estudio.
+      </p>
+
+      <h2>10. Cambios a esta política</h2>
+      <p>
+        Podemos actualizar esta Política de Privacidad ocasionalmente. Si realizamos
+        cambios importantes, lo indicaremos actualizando la fecha al inicio de este
+        documento.
+      </p>
+
+      <div class="contact">
+        <strong>¿Preguntas sobre esta política o sobre tus datos?</strong>
+        Escríbenos a <a href="mailto:rushfitness.tampico@gmail.com">rushfitness.tampico@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>RUSH Fitness</footer>
 </body>
 </html>
